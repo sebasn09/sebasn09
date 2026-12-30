@@ -1,4 +1,7 @@
 <div align="center">
+  <div align="center">
+  <img src="./banner.jpg" alt="sebasn09 banner" width="100%" />
+</div>
   <h1>Sebastián — <code>sebasn09</code></h1>
   <p><b>Learning in Public • Software Development • Automation & AI Experiments</b></p>
   <p>
