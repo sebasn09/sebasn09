@@ -1,47 +1,40 @@
 <div align="center">
-  <div align="center">
-  <img src="./banner.jpeg" alt="sebasn09 banner" width="100%" />
-</div>
-  <h1>Sebastián — <code>sebasn09</code></h1>
-  <p><b>Learning in Public • Software Development • Automation & AI Experiments</b></p>
+  <img src="./banner.jpeg" alt="SebasN09 — Explore. Create. Experiment." width="100%" />
+  <h1>Sebastián Patiño · <code>sebasn09</code></h1>
+  <p><b>Electronics Engineer · Software QA &amp; IoT Validation</b></p>
   <p>
-    <a href="https://github.com/sebasn09">
-      <img src="https://img.shields.io/badge/GitHub-sebasn09-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/pytest-0A6C91?style=flat&logo=pytest&logoColor=white" alt="pytest" />
+    <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+    <br />
+    <img src="https://img.shields.io/badge/React-087EA4?style=flat&logo=react&logoColor=white" alt="React" />
+    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" alt="PyTorch" />
+    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white" alt="Streamlit" />
+    <img src="https://img.shields.io/badge/Remotion-0B84F3?style=flat&logo=remotion&logoColor=white" alt="Remotion" />
+    <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white" alt="Blender" />
   </p>
 </div>
 
----
+## About me
 
-### About Me
-I'm an Electronics Engineer with 10+ years of experience across technical support, field applications engineering, software QA, and IoT validation.
+I have 10+ years of experience across technical support, field applications engineering, software QA, and IoT validation. I use this space to learn in public through software development, test automation, AI, and creative coding.
 
-This GitHub profile is my public lab, where I explore software development, test automation, artificial intelligence, and creative coding through hands-on projects.
+One question connects my projects: **How can I tell when a change breaks something?** In Blender Lab, I compare new renders with approved images to catch subtle changes in lighting and geometry.
 
-I believe in learning by building, documenting the process, and sharing what I discover along the way.
+## Featured projects
 
-**My approach is simple: identify a problem, investigate, build, test, and iterate.**
-
-### Tools I'm Currently Exploring
-<p>
-  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=E50914" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=E50914" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=E50914" alt="React" />
-  <img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=E50914" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Remotion-111111?style=for-the-badge&logo=remotion&logoColor=E50914" alt="Remotion" />
-  <img src="https://img.shields.io/badge/Streamlit-111111?style=for-the-badge&logo=streamlit&logoColor=E50914" alt="Streamlit" />
-</p>
-
-### Featured Public Projects
-| Project | What it is | Stack |
+| Project | What I'm building | Tools |
 | :--- | :--- | :--- |
-| **[servihome-fsm](https://github.com/sebasn09/servihome-fsm)** | Field Service Management system built step by step. | Python, FastAPI, Playwright, pytest |
-| **[sebasn09-studio](https://github.com/sebasn09/sebasn09-studio)** | Local code-driven audiovisual experimentation studio. | TypeScript, Remotion, Python |
-| **[sebasn09-tech-videos](https://github.com/sebasn09/sebasn09-tech-videos)** | Vertical videos about software engineering, created as code. | TypeScript, React, Remotion |
-| **[neural-playground](https://github.com/sebasn09/neural-playground)** | Interactive MNIST digit recognition experiment. | Python, PyTorch, Streamlit |
+| **[ServiHome FSM](https://github.com/sebasn09/servihome-fsm)** | A field service app for tracking requests and assigning technicians. | Python, FastAPI, Playwright, pytest |
+| **[Blender Lab](https://github.com/sebasn09/sebasn09-blender-lab)** | 3D scenes generated from Python, with automated visual regression tests. [See the Cinematic Cube release](https://github.com/sebasn09/sebasn09-blender-lab/releases/tag/v0.2.0). | Blender, Python, Cycles |
+| **[Neural Playground](https://github.com/sebasn09/neural-playground)** | An interactive demo where you draw a digit and inspect the model’s predictions. | Python, PyTorch, Streamlit |
+| **[SebasN09 Studio](https://github.com/sebasn09/sebasn09-studio)** | A local studio for experimenting with audio and video through code. | TypeScript, Remotion, Python |
+| **[Tech Videos](https://github.com/sebasn09/sebasn09-tech-videos)** | Short vertical videos that explain software engineering concepts through animation. | TypeScript, React, Remotion |
 
 ---
 
 <div align="center">
-  <sub>Always learning, always building.</sub>
+  <sub>Explore. Create. Experiment.</sub>
 </div>
