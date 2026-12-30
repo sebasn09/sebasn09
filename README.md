@@ -14,9 +14,13 @@
 ---
 
 ### About Me
-After spending several years working in the field, I decided to get back into active learning. This profile is my public lab—a place where I document what I research, test, and build along the way.
+I'm an Electronics Engineer with 10+ years of experience across technical support, field applications engineering, software QA, and IoT validation.
 
-I don't know everything upfront; my approach is to pick a problem, investigate, implement, and iterate. *(Some other projects are still cooking in private repos while they take shape.)*
+This GitHub profile is my public lab, where I explore software development, test automation, artificial intelligence, and creative coding through hands-on projects.
+
+I believe in learning by building, documenting the process, and sharing what I discover along the way.
+
+**My approach is simple: identify a problem, investigate, build, test, and iterate.**
 
 ### Tools I'm Currently Exploring
 <p>
@@ -31,7 +35,7 @@ I don't know everything upfront; my approach is to pick a problem, investigate, 
 ### Featured Public Projects
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[servihome-fsm](https://github.com/sebasn09/servihome-fsm)** | Field Service Management system built step by step. | Python |
+| **[servihome-fsm](https://github.com/sebasn09/servihome-fsm)** | Field Service Management system built step by step. | Python, FastAPI, Playwright, pytest |
 | **[sebasn09-studio](https://github.com/sebasn09/sebasn09-studio)** | Local code-driven audiovisual experimentation studio. | TypeScript, Remotion, Python |
 | **[sebasn09-tech-videos](https://github.com/sebasn09/sebasn09-tech-videos)** | Vertical videos about software engineering, created as code. | TypeScript, React, Remotion |
 | **[neural-playground](https://github.com/sebasn09/neural-playground)** | Interactive MNIST digit recognition experiment. | Python, PyTorch, Streamlit |
